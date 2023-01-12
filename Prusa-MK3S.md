@@ -1,6 +1,6 @@
 This maintenance should be performed approximately every _**600 - 800**_ print hours to prevent any possible issues
 
-## Useful tools:
+## Useful tools
 Besides the usual tools, such as Allen keys, needle-nose pliers, and IPA + paper towels, you might need:
 
 * **Lubricant**
