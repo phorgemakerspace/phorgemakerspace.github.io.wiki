@@ -3,16 +3,16 @@ This maintenance should be performed approximately every _**600 - 800**_ print h
 ## Useful tools:
 Besides the usual tools, such as Allen keys, needle-nose pliers, and IPA + paper towels, you might need:
 
-* ### Lubricant
+* **Lubricant**
 
 > As for the type of lubricant, the best option is to use Prusa lubricant. Using oils such as the standard WD-40 is not optimal, as the thin substance may not bring as much lubrication as needed. WD-40 Specialist Lithium Grease (the one for hinges and bearings) is much better. Denser greases may accumulate dust over time, which may cause even more damage to the bearings at the end of the day.
 >
 > The best lubricant is a homogeneous, soft grease with lithium additives. As for some third party products, GLEIT-µ HF 400 and Mogul LV 2-EP are very good. In general, Super-lube or any other multi-purpose grease will do fine as well.
 
-* ### Compressed air
+* **Compressed air**
 > Also known as canned air. Be sure to **not** hold it upside down while spraying - otherwise, you could damage any electronic components while trying to clean them
 
-* ### Brush
+* **Brush**
 > A small brass brush is an ideal tool for cleaning the hobbed pulleys. If you don't have a brass brush any brush with hard bristles will do the job.
 
 _During the maintenance, we will be dealing purely with mechanical parts. Please switch your printer off and unplug the power cable from the PSU._
@@ -30,7 +30,7 @@ Don't overtighten the screws on the back of the extruder (X-carriage-back) nor t
 
 * furthermore, make sure the extruder idler screw (M3x40 with the spring on it) is not overtightened or too loose. Ideally, the screw should be protruding on both sides of the extruder, on the right side, it should be poking out of the hexagonal nut by approximately 0.5 mm (0.02 inches).
 
-# Firmware and software
+## Firmware and software
 Always make sure you are using the latest stable firmware version for your specific printer model.
 
 You should also use the latest version of Prusa Slicer.
