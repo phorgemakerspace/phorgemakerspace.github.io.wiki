@@ -27,7 +27,7 @@ After every 40 hours of printing, use ZEISS lens cleaning wipes (available on Am
 1. **Remove Printer Head** \
 Turn off your Glowforge. Grasp the printer head as shown, and pull gently up and back to disengage the magnets and remove it. \
 
-![alt_text](images/image1.png "image_tooltip")
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/image10.png "image_tooltip")
 
 2. **Wipe Windows on Underside of Printer Head** \
 Turning the printer head over, use a ZEISS cleaning wipe to gently wipe the small window on either side of the lens.
