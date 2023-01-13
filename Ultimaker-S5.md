@@ -168,3 +168,5 @@ Start with the right X axle. Place the print head in the back-left corner of the
 Repeat this for the other axles. Make sure to move the print head to the opposite side each time.
 
 The axles should not move at all. If one of the axles does move, you will notice a ticking noise caused by the pulleys hitting the frame. In this case, it is recommended to calibrate the print head.
+
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/ultimakers5/image04.jpg)
