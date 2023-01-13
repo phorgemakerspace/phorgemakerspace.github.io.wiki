@@ -25,29 +25,29 @@ Return the crumb tray to the original location, sliding it in horizontally. Be c
 After every 40 hours of printing, use ZEISS lens cleaning wipes (available on Amazon and many other stores) to clean the cameras, laser lens, and windows. This will keep the unit working properly and prevent permanent damage to your unit.
 
 1. **Remove Printer Head** \
-Turn off your Glowforge. Grasp the printer head as shown, and pull gently up and back to disengage the magnets and remove it. \
+Turn off your Glowforge. Grasp the printer head as shown, and pull gently up and back to disengage the magnets and remove it.
 
 ![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image01.png)
 
 2. **Wipe Windows on Underside of Printer Head** \
 Turning the printer head over, use a ZEISS cleaning wipe to gently wipe the small window on either side of the lens.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image02.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image02.jpg)
 
 3. **Remove Lens** \
-Gently insert the lens tool into the bottom of the head with the “Remove” arrow pointing in. When you hear the magnet click, withdraw the tool and the lens. \
+Gently insert the lens tool into the bottom of the head with the “Remove” arrow pointing in. When you hear the magnet click, withdraw the tool and the lens.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image03.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image03.jpg)
 
 4. **Wipe Lens** \
-Gently slide the lens off the lens tool and wipe both sides with a lens wipe. Be careful to touch only the metal ring to avoid fingerprints on the lens. \
+Gently slide the lens off the lens tool and wipe both sides with a lens wipe. Be careful to touch only the metal ring to avoid fingerprints on the lens.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image04.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image04.jpg)
 
 5. **Replace Lens** \
 Flip the lens tool until the “Install” arrow points up. Set the lens down on the lens tool. The open side goes away from the blue plastic, so it looks like a bowl on top of the tool. It will sit firmly on the tool and will not wiggle. Slide the lens tool up into the printer head until the magnet clicks, then remove the tool.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image05.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image05.jpg)
 
 6. **Replace the Printhead** \
 Review instructions for [snapping in your printer head](https://support.glowforge.com/hc/en-us/articles/360034142393#snap-in-the-printer-head) (below), then put the head back on.
@@ -104,21 +104,21 @@ The top of the Printer Head is held on by strong magnets. Grasping only the top,
 
 ![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image15.png)
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image16.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image16.jpg)
 
 
 7. **Set the mirror gently back into the notch** \
 The Glowforge logo on the handle will face up and sit parallel to the floor. It will rest softly in place - there is no need to push it in.
     * The mirror handle should look like this: 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image17.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image17.jpg)
 
     * It should NOT look like any of the below:
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image18.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image18.jpg)
  
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image19.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image19.jpg)
  
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image20.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image20.jpg)
 
 
 8. **Tap the blue handle once** \
@@ -138,10 +138,10 @@ To avoid damage to your Glowforge, follow these instructions very closely:
 Over time, debris can build up on the circuit board on your Printer Head. It’s not necessary to clean it. But if you’d like to, here’s how:
     * Grasp the Printer Head as shown, and pull gently up and back to disengage the magnets and remove it.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image21.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image21.jpg)
 
     * Without disconnecting the wire ribbon, use canned air to blow the dust away from the circuit board
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image22.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image22.jpg)
 
     * Review instructions for snapping in your Printer Head, then put the Printer Head back on.
 ![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image23.png)
@@ -150,15 +150,15 @@ Over time, debris can build up on the circuit board on your Printer Head. It’s
 There’s another circuit board on the left side of your unit. It’s not necessary to clean this one either. If you’d prefer to, follow the steps here:
     * Use both hands to gently move the laser arm to the front of the bed. You’ll see the circuit board on the left side of your unit.
     * Use canned air to blow the dust away. 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image24.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image24.jpg)
     * Use both hands to roll the laser arm back to the middle of the bed.
 
 5. **Spray a Lint-Free Cloth** \
 If you want to use Isopropyl Alcohol, spray it on a lint-free cloth, then wipe debris away with the damp cloth. Never spray liquid on or in your Glowforge printer.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image25.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image25.jpg)
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image26.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image26.jpg)
 
 6. **Allow All Moisture to Dry Completely** \
 Wait for your Glowforge unit to dry completely before turning it back on.
@@ -168,9 +168,9 @@ Wait for your Glowforge unit to dry completely before turning it back on.
 After vacuuming out any loose debris, you can give your exhaust fan a deeper clean with the following steps. To perform the full fan maintenance you'll need to obtain a can of 3M Novec Electronic Degreaser, which you can purchase from [Amazon](https://www.amazon.com/3M-Chemicals-Degreaser-12-oz/dp/B005T8U51W/) or [Digikey](https://www.digikey.com/product-detail/en/3m/NOVEC-ELECTRONIC-DEGREASER/3M155810-ND/5252372)
 
 1. **Remove hose from unit** \
-Squeeze the two ends of the ring clamp together and pull the clamp and the hose away from your Glowforge to remove them. \
+Squeeze the two ends of the ring clamp together and pull the clamp and the hose away from your Glowforge to remove them.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image27.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image27.jpg)
 
 2. **Vacuum Exhaust Connections** \
 Use a vacuum to remove dust and debris from your Glowforge unit’s exhaust connection as well as from your outdoor exhaust vent.
@@ -212,7 +212,7 @@ Here’s how to remove the printer head so you can access the carriage plate.
 1. **Remove the Printer Head** \
 Holding only the finished black surfaces, grasp the printer head as shown. Pull gently up and back to disengage the magnets and remove the head.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image28.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image28.jpg)
 
 
 2. **Unplug the Wire Ribbon** \
@@ -230,7 +230,7 @@ Gently slide the carriage plate to the center of the laser arm so it’s out of 
 2. **Locate laser arm pulley** \
 Reach under the laser arm on the right side and feel for where the black belt engages a round pulley on the bottom of the laser arm.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image30.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image30.jpg)
 
 3. **Take the belt off of the laser arm** \
 Place your thumb between the belt and the laser arm near the pulley. Now, push down on the belt while sliding the belt to the right towards the pulley. The belt will slide off of the pulley. Don’t be afraid to use pressure.
@@ -243,7 +243,7 @@ You’re finally ready to remove the carriage plate and access the air assist fa
 1. **Grasp carriage plate as shown** \
 Place both index fingers on the rear corners of the plate and both thumbs on top of the front wheels. Use your other fingers to support the plate.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image31.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image31.jpg)
 
 
 2. **Pull plate toward you** \
@@ -255,7 +255,7 @@ Push down with your thumbs to angle the plate down and towards the back of the G
 
 See the black plastic fan on the underside of the carriage plate? This is the air assist fan.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image32.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image32.jpg)
 
 You can clear debris or buildup with a can of compressed air. If you notice damage to the fan itself, please send a photo of the fan blades to support@glowforge.com.
 
@@ -266,12 +266,12 @@ Start by reattaching the carriage plate.
 1. **Unwrap the belt and hold the carriage plate as shown** \
 Place your index fingers on the back corners of the carriage plate and your thumbs on top of the front wheels.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image33.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image33.jpg)
 
 2. **Hook the plate back on the laser arm** \
 Hook the rear wheels on the groove under the laser arm. The front wheels should be mostly visible.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image34.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image34.jpg)
 
 3. **Pull plate forward and up to engage** \
 Pull the plate forward until the front wheels clear the laser arm then angle the plate up until the wheels are in line with the rail. Release the plate – it should grasp the rail firmly.
@@ -281,15 +281,15 @@ Pull the plate forward until the front wheels clear the laser arm then angle the
 The next step is to put the driver belt back on both left and right sides of the laser arm.
 
 1. **Pick up the right side of the belt** \
-Make sure the belt is not twisted. The outside of the belt should be smooth and the inside should have ridges. \
+Make sure the belt is not twisted. The outside of the belt should be smooth and the inside should have ridges.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image35.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image35.jpg)
 
 2. **Hook the belt onto the pulley on the right on the underside of the laser arm**
 3. **Attach the belt on the left side of the laser arm** \
 Using your left hand, set the belt on the front half of the motor (the silver piece on the left hand side below the laser arm) and support it with your fingers by placing them under the motor. The belt will not be fully on the motor. Use your left thumb and fingers to clamp the belt firmly in place and apply pressure.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image36.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image36.jpg)
 
 4. **Guide the belt around the pulley** \
 Still holding the belt and motor firmly with your left hand, use the pressure from your left fingers to guide the belt clockwise around the pulley as your right hand slowly pushes the carriage plate to the left. The belt should roll onto the pulley until it is secure.
@@ -305,10 +305,10 @@ Do not touch any part of the printer head that is not flat black metal. Again, b
 2. **Slide the ribbon into the printer head** \
 Take the ribbon end out of where you tucked it into the laser arm. Make sure the tab on the wire ribbon is facing up. Slide the ribbon into the head until it clicks.
 
-![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image37.png)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image37.jpg)
 
 3. **Attach the head to the laser arm** \
-As shown, lower the printer head over the metal plate so that it rests next to the two round posts. Then push it gently away from you – you’ll feel a “click” as magnets pull the printer head until it sits snugly atop the metal plate. \
+As shown, lower the printer head over the metal plate so that it rests next to the two round posts. Then push it gently away from you – you’ll feel a “click” as magnets pull the printer head until it sits snugly atop the metal plate.
 
 ![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/glowforge/image38.png)
 
