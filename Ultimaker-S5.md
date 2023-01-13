@@ -90,7 +90,7 @@ Before starting a new print, always check the surface of the build plate. At lea
 **Caution:** Make sure to thoroughly dry the glass plate before placing it back in the printer.
 
 
-![alt_text](images/image1.jpg "image_tooltip")
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/ultimakers5/image01.jpg)
 
 
 
@@ -118,7 +118,7 @@ Before starting a new print, always check the nozzles. At least once a month, re
 **Caution:** The nozzle cover is fragile and has a sealing function. Be careful not to damage the nozzle cover when using tweezers.
 
 
-![alt_text](images/image2.jpg "image_tooltip")
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/ultimakers5/image02.jpg)
 
 
 **Tip:** Material may have accumulated higher up on the outside of the nozzle, above the nozzle cover. Check if this is the case by opening the print head fan bracket. To ensure the print head can close smoothly, this material should be removed using tweezers, as described above.
@@ -140,7 +140,7 @@ Small pieces of material can gather inside the printer, such as priming blobs. R
 
 **Note:** In combination with the Material Station, it is recommended to clean the inside of the printer more frequently. Remove the strands of filament created by the [prime/deprime procedure](https://support.ultimaker.com/hc/en-us/articles/360012412780) after every print, or at least once a week. 
 
-![alt_text](images/image3.jpg "image_tooltip")
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/ultimakers5/image03.jpg)
 
 ### Lubricate the axles
 
