@@ -82,7 +82,9 @@ For regular maintenance it is enough to apply the lubricant on the smooth rods. 
 For the following steps, please prepare:
 * Prusa lubricant or similar
 * Several paper towels or cloths
+
 _Approved lubricants: GLEIT-µ HF 400 or Mogul LV 2-EP_
+
 ![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/mk3s/image03.png)
 
 ### Cleaning all the axes
