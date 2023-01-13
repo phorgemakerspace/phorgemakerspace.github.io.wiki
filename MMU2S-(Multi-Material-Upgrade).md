@@ -1,4 +1,4 @@
-![alt_text](images/image1.jpg)
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/mmu2s/image01.jpg)
 
 ## Cleaning
 
@@ -6,7 +6,7 @@
 
 The pulleys may be grinding the filament and its dust may accumulate around them. The best practice is to clean the pulleys with a mini-brush or some similar tool every now and then. The pulleys also must be perfectly aligned with the filament holes, as shown on the photo below, and well tightened by the small black grub screw against the flat part of the Pulley motor axis.
 
-![alt_text](images/image2.jpg "image_tooltip")
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/mmu2s/image02.jpg)
 
 ### Clogged selector
 
