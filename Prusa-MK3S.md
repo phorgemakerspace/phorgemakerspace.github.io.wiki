@@ -51,9 +51,14 @@ The printer is equipped with two Bondtech drive gears on the extruder motor shaf
 Open the Extruder idler door. You can see how to do it in the assembly manuals, in the E-axis assembly chapter.
 
 * Both hobbed gears can have a build-up of filament shavings stuck in the grooves. Using the brush, clean what you can, then rotate the gear a few degrees and repeat until you do a full turn. If you're cleaning the gear inside the extruder without removing the extruder motor first, be sure to cover the PTFE tube to avoid any bits getting inside (you can use a cotton swab - it will reliably cover the tube without damaging it). After you're done cleaning, give it a good puff of air to clean any remains, while the PTFE tube is still covered.
+
 * The two small bearings inside of the idler Bondtech gear don't need any maintenance. It is also important to check if the shaft of the idler gear is well centered and if it goes through both ears of the Extruder Idler plastic part.
 
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/mk3s/image01.jpg)
+
 * The gears can be covered by rust. There is no need to worry: it is just rusted dust particles. The gears themselves should not be damaged. Clean them with a brass brush. Use tweezers or a needle to remove any problematic bits of filament. Afterward, use the brush again to clean the rest and apply the same lubricant that you used for the rods and bearings.
+
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/mk3s/image02.jpg)
 
 **MAKE SURE THE LUBRICANT NEVER GETS INTO CONTACT WITH THE FILAMENT.**
 
@@ -78,6 +83,7 @@ For the following steps, please prepare:
 * Prusa lubricant or similar
 * Several paper towels or cloths
 _Approved lubricants: GLEIT-µ HF 400 or Mogul LV 2-EP_
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/mk3s/image03.png)
 
 ### Cleaning all the axes
 First, let's clean the printer axes. We will use X-axis as an example, but you can apply a similar approach to the remaining axes. Keep in mind that the Z-axis should be moved using the printer's menu.
@@ -114,5 +120,7 @@ Assuming the Z-axis is cleaned, let's move to the lubrication process. Open the 
 - Move the Z-axis all the way up. Use the menu again.
 - Apply an even smaller drop on the parts of the rods, which were previously covered with the X-ends and move the Z-axis all the way down.
 - You should create a very thin layer of the lubricant on both rods, check for any significant excess of the paste and clean it, as it will catch a lot of dust over time.
+
+![alt_text](https://raw.githubusercontent.com/phorgemakerspace/phorgemakerspace.github.io/main/wiki/images/mk3s/image04.png)
 
 _**DON'T APPLY THE LUBRICANT ON THE LEAD SCREWS OR TR. NUTS!!!**_
