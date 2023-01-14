@@ -3,4 +3,4 @@ Other documents:
 * [Makerspace Rules](https://form.jotform.com/230071503613442)
 * [Accidental Waiver & Release of Liability](https://form.jotform.com/230071503613442)
 * [Personal Accident/Injury Form](https://form.jotform.com/230071503613442)
-* [Makerspace Utilization Contract](https://form.jotform.com/230071503613442)
+* [Makerspace Utilization Contract](https://form.jotform.com/230130446936048)
